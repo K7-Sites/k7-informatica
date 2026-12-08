@@ -60,12 +60,16 @@ export default function Home() {
         </div>
         <div className="work-video-grid">
           <article className="work-video-card">
-            <FullscreenVideo poster="/images/videos/limpeza-pc-notebook.jpg" src="/videos/limpeza-pc-notebook.mp4" label="Limpeza de PC e notebook" />
+            <FullscreenVideo poster="/images/videos/limpeza-pc-notebook.webp" src="/videos/limpeza-pc-notebook.mp4" label="Limpeza de PC e notebook" />
             <div className="work-video-info"><h3>Limpeza de PC e notebook</h3><p>Confira nosso processo de limpeza e manutenção para cuidar do seu equipamento.</p></div>
           </article>
           <article className="work-video-card">
-            <FullscreenVideo poster="/images/videos/troca-tela-notebook.jpg" src="/videos/troca-tela-notebook.mp4" label="Troca de tela de notebook" />
+            <FullscreenVideo poster="/images/videos/troca-tela-notebook.webp" src="/videos/troca-tela-notebook.mp4" label="Troca de tela de notebook" />
             <div className="work-video-info"><h3>Troca de tela de notebook</h3><p>Acompanhe um dos serviços de manutenção realizados pela K7.</p></div>
+          </article>
+          <article className="work-video-card">
+            <FullscreenVideo poster="/images/videos/upgrade-ssd-notebook.webp" src="/videos/upgrade-ssd-notebook.mp4" label="Upgrade de HD para SSD em notebook" />
+            <div className="work-video-info"><h3>Upgrade de HD para SSD</h3><p>Veja a troca do HD por SSD e a diferença no desempenho do notebook.</p></div>
           </article>
         </div>
       </div>

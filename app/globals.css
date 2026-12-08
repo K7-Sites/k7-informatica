@@ -37,13 +37,21 @@
 @media(max-width:540px){.container{width:calc(100% - 32px);max-width:none;padding-inline:0}}
 
 /* Service videos */
-.work-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.work-video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .work-video-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#0b1120;box-shadow:0 20px 55px rgba(0,0,0,.22)}
 .work-video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#050814}
 .work-video-info{padding:22px 24px}
 .work-video-info h3{margin:0 0 6px;font-size:21px}
 .work-video-info p{margin:0;color:var(--muted);font-size:14px}
-@media(max-width:780px){.work-video-grid{grid-template-columns:1fr;gap:18px}.work-video-info{padding:18px}}
+.video-facade{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#050814;cursor:pointer;overflow:hidden}
+.video-facade img{display:block;width:100%;height:100%;object-fit:contain}
+.video-facade-play{position:absolute;inset:50% auto auto 50%;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:rgba(21,101,255,.9);color:#fff;font-size:22px;transform:translate(-50%,-50%);box-shadow:0 0 0 8px rgba(21,101,255,.18),0 12px 30px rgba(0,0,0,.45);transition:transform .25s ease,box-shadow .25s ease}
+.video-facade-play i{margin-left:4px}
+.video-facade:hover .video-facade-play,.video-facade:focus-visible .video-facade-play{transform:translate(-50%,-50%) scale(1.08);box-shadow:0 0 0 12px rgba(21,101,255,.22),0 12px 30px rgba(0,0,0,.45)}
+.video-facade:focus-visible{outline:2px solid #8bb5ff;outline-offset:-2px}
+@media(max-width:1024px){.work-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work-video-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 12px)}}
+@media(max-width:780px){.work-video-grid{grid-template-columns:1fr;gap:18px}.work-video-card:last-child:nth-child(odd){width:100%}.work-video-info{padding:18px}}
+@media(prefers-reduced-motion:reduce){.video-facade-play{transition:none}}
 
 /* Preserve the rotating radar on smaller screens. */
 @media(max-width:900px){
